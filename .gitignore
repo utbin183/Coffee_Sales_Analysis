@@ -1,0 +1,58 @@
+# Python virtual environments
+.venv/
+venv/
+env/
+
+# Python cache and compiled files
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Environment variables and credentials
+.env
+.env.*
+!.env.example
+.pgpass
+pgpass.conf
+secrets.json
+credentials.json
+
+# Jupyter Notebook
+.ipynb_checkpoints/
+
+# IDE and editor settings
+.vscode/
+.idea/
+
+# Operating system files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Logs and temporary files
+*.log
+*.tmp
+*.temp
+*.bak
+
+# PostgreSQL backups
+*.dump
+*.backup
+
+# Generated data
+data/processed/
+data/analysis/csv_reference/
+
+# Power BI temporary files
+*.pbix.tmp
+*.pbit.tmp
+*.abf
+~$*
+
+# Personal notes and archived documents
+notes.txt
+docs/notes.txt
+docs/archive/

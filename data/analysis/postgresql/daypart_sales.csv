@@ -1,0 +1,5 @@
+﻿daypart,transactions,quantity,revenue,observed_hours
+Afternoon (12-16),44437,63853,204760.93,5
+Early (00-05),8,12,33.50,1
+Evening (17-23),22920,32978,105731.33,4
+Morning (06-11),81751,117627,388286.57,6

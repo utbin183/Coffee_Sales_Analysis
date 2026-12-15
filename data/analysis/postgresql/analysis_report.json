@@ -1,0 +1,19 @@
+{
+  "status": "PASS",
+  "mode": "POSTGRESQL",
+  "csv_sha256": "72585858ae2f55d9acf6d477243266702232f51c808c7223edb2331ab4d43f1a",
+  "sql_vs_pandas": "PASS",
+  "reference_reconciliation": "PASS",
+  "query_rows": {
+    "kpi_summary": 1,
+    "monthly_sales": 6,
+    "product_sales": 80,
+    "store_sales": 3,
+    "hourly_sales": 16,
+    "daypart_sales": 4,
+    "monthly_store_sales": 18,
+    "category_sales": 9,
+    "weekday_sales": 7,
+    "hourly_store_sales": 45
+  }
+}

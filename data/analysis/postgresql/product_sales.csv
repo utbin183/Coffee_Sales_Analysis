@@ -1,0 +1,81 @@
+﻿product_id,product_detail,product_category,product_type,transactions,quantity,revenue,revenue_share_pct
+50,Earl Grey Rg,Tea,Brewed Black tea,3053,4708,11770.00,1.6842862517895184
+59,Dark chocolate Lg,Drinking Chocolate,Hot chocolate,3029,4668,21006.00,3.0059572646636043
+54,Morning Sunrise Chai Rg,Tea,Brewed Chai tea,3026,4643,11607.50,1.6610325121195271
+38,Latte,Coffee,Barista Espresso,2990,4602,17257.50,2.4695471529530682
+44,Peppermint Rg,Tea,Brewed herbal tea,2949,4564,11410.00,1.6327702746744609
+29,Columbian Medium Roast Rg,Coffee,Gourmet brewed coffee,3013,4547,11367.50,1.6266885273761555
+52,Traditional Blend Chai Rg,Tea,Brewed Chai tea,2955,4512,11280.00,1.6141672829384679
+39,Latte Rg,Coffee,Barista Espresso,2896,4497,19112.25,2.7349617600479373
+22,Our Old Time Diner Blend Sm,Coffee,Drip coffee,2919,4484,8968.00,1.2833202299106543
+46,Serenity Green Tea Rg,Tea,Brewed Green tea,2921,4477,11192.50,1.6016460385007803
+61,Sustainably Grown Organic Lg,Drinking Chocolate,Hot chocolate,2961,4453,21151.75,3.0268140803983811
+31,Ethiopia Sm,Coffee,Gourmet brewed coffee,2833,4433,9752.60,1.3955964400341934
+23,Our Old Time Diner Blend Rg,Coffee,Drip coffee,2894,4410,11025.00,1.5776767991486355
+57,Spicy Eye Opener Chai Lg,Tea,Brewed Chai tea,2951,4404,13652.40,1.9536575721266967
+36,Jamaican Coffee River Lg,Coffee,Premium brewed coffee,2911,4395,16481.25,2.3584658272987255
+32,Ethiopia Rg,Coffee,Gourmet brewed coffee,2866,4393,13179.00,1.8859140622203961
+26,Brazilian Rg,Coffee,Organic brewed coffee,2904,4385,13155.00,1.8824796637460590
+45,Peppermint Lg,Tea,Brewed herbal tea,2857,4350,13050.00,1.8674541704208339
+55,Morning Sunrise Chai Lg,Tea,Brewed Chai tea,2830,4346,17384.00,2.4876492949115537
+60,Sustainably Grown Organic Rg,Drinking Chocolate,Hot chocolate,2842,4329,16233.75,2.3230485930321235
+42,Lemon Grass Rg,Tea,Brewed herbal tea,2792,4325,10812.50,1.5472680626571085
+27,Brazilian Lg,Coffee,Organic brewed coffee,2771,4317,15109.50,2.1621684894998919
+25,Brazilian Sm,Coffee,Organic brewed coffee,2814,4310,9482.00,1.3568735972360419
+49,English Breakfast Lg,Tea,Brewed Black tea,2852,4309,12927.00,1.8498528782398559
+40,Cappuccino,Coffee,Barista Espresso,2793,4266,15997.50,2.2892412330503670
+51,Earl Grey Lg,Tea,Brewed Black tea,2702,4245,12735.00,1.8223776904451586
+33,Ethiopia Lg,Coffee,Gourmet brewed coffee,2741,4227,14794.50,2.1170920095242166
+47,Serenity Green Tea Lg,Tea,Brewed Green tea,2750,4220,12660.00,1.8116451952128549
+48,English Breakfast Rg,Tea,Brewed Black tea,2743,4200,10500.00,1.5025493325225100
+30,Columbian Medium Roast Lg,Coffee,Gourmet brewed coffee,2731,4195,12585.00,1.8009126999805513
+28,Columbian Medium Roast Sm,Coffee,Gourmet brewed coffee,2728,4178,8356.00,1.1957430688150565
+53,Traditional Blend Chai Lg,Tea,Brewed Chai tea,2716,4174,12522.00,1.7918974039854162
+56,Spicy Eye Opener Chai Rg,Tea,Brewed Chai tea,2705,4171,10636.05,1.5220180788739088
+37,Espresso shot,Coffee,Barista Espresso,2730,4165,12495.00,1.7880337057017869
+41,Cappuccino Lg,Coffee,Barista Espresso,2772,4151,17641.75,2.5245333035265706
+43,Lemon Grass Lg,Tea,Brewed herbal tea,2647,4089,12267.00,1.7554069201955838
+34,Jamaican Coffee River Sm,Coffee,Premium brewed coffee,2630,4018,9844.10,1.4086900842176039
+35,Jamaican Coffee River Rg,Coffee,Premium brewed coffee,2594,4018,12455.80,1.7824241881937029
+58,Dark chocolate Rg,Drinking Chocolate,Hot chocolate,2636,4007,14024.50,2.0069050584725659
+24,Our Old Time Diner Blend Lg,Coffee,Drip coffee,2664,3997,11991.00,1.7159113377407064
+87,Ouro Brasileiro shot,Coffee,Barista Espresso,2222,3262,8902.20,1.2739042540935132
+71,Chocolate Croissant,Bakery,Pastry,3076,3096,11625.98,1.6636769989447668
+65,Sugar Free Vanilla syrup,Flavours,Sugar free syrup,1811,2905,2324.00,0.33256425226498221633
+84,Chocolate syrup,Flavours,Regular syrup,1733,2658,2126.40,0.30428770482627288502
+63,Carmel syrup,Flavours,Regular syrup,1725,2576,2060.80,0.29490034899641796532
+72,Ginger Scone,Bakery,Scone,2324,2540,8011.61,1.1464608817076825
+64,Hazelnut syrup,Flavours,Regular syrup,1521,2372,1897.60,0.27154643937092523825
+70,Cranberry Scone,Bakery,Scone,2077,2092,6818.44,0.97571833055664601682
+69,Hazelnut Biscotti,Bakery,Biscotti,2009,2028,6608.01,0.94560581093353060900
+79,Jumbo Savory Scone,Bakery,Scone,2008,2028,7626.62,1.0913688371812215
+78,Scottish Cream Scone,Bakery,Scone,1952,1985,8949.45,1.2806657260898645
+75,Croissant,Bakery,Pastry,1933,1954,6861.88,0.98193459179519628682
+76,Chocolate Chip Biscotti,Bakery,Biscotti,1891,1924,6748.96,0.96577574697343992199
+73,Almond Croissant,Bakery,Pastry,1903,1911,7168.13,1.0257589473271028
+74,Ginger Biscotti,Bakery,Biscotti,1811,1836,6436.56,0.92107132683248448121
+77,Oatmeal Scone,Bakery,Scone,1812,1820,5460.00,0.78132565291170520703
+83,I Need My Bean! Latte cup,Branded,Housewares,304,315,4509.00,0.64523761336609501438
+8,Civet Cat,Coffee beans,Premium Beans,190,260,11700.00,1.6742692562393683
+82,I Need My Bean! Diner mug,Branded,Housewares,222,240,2935.00,0.41999831342414922759
+20,Sustainably Grown Organic,Packaged Chocolate,Organic Chocolate,221,221,1679.60,0.24035065322902931607
+81,I Need My Bean! T-shirt,Branded,Clothing,221,221,6163.00,0.88192490822249802032
+6,Ethiopia,Coffee beans,Gourmet Beans,218,218,4578.00,0.65511150897981436590
+1,Brazilian - Organic,Coffee beans,Organic Beans,209,214,3852.00,0.55122095513111510210
+9,Organic Decaf Blend,Coffee beans,Organic Beans,206,206,4657.50,0.66648795392605622743
+2,Our Old Time Diner Blend,Coffee beans,House blend Beans,183,183,3294.00,0.47137119060277599853
+3,Espresso Roast,Coffee beans,Espresso Beans,169,169,2492.75,0.35671236653766541297
+17,Morning Sunrise Chai,Loose Tea,Chai tea,168,168,1596.00,0.22838749854342152206
+13,English Breakfast,Loose Tea,Black tea,161,161,1440.95,0.20619985339983912419
+15,Serenity Green Tea,Loose Tea,Green tea,159,159,1470.75,0.21046423150547443832
+12,Peppermint,Loose Tea,Herbal tea,153,153,1369.35,0.19595389795139991305
+16,Traditional Blend Chai,Loose Tea,Chai tea,153,153,1369.35,0.19595389795139991305
+11,Lemon Grass,Loose Tea,Herbal tea,152,152,1360.40,0.19467315352034501166
+4,Primo Espresso Roast,Coffee beans,Espresso Beans,150,150,3067.50,0.43895905500121899681
+5,Columbian Medium Roast,Coffee beans,Gourmet Beans,148,148,2220.00,0.31768185887618783143
+21,Chili Mayan,Packaged Chocolate,Drinking Chocolate,148,148,1972.84,0.28231327858797225287
+7,Jamacian Coffee River,Coffee beans,Premium Beans,146,146,2883.50,0.41262866669796739276
+14,Earl Grey,Loose Tea,Black tea,142,142,1270.90,0.18186570920979599773
+10,Guatemalan Sustainably Grown,Coffee beans,Green beans,134,134,1340.00,0.19175391481715842077
+18,Spicy Eye Opener Chai,Loose Tea,Chai tea,122,122,1335.90,0.19116720507779248829
+19,Dark chocolate,Packaged Chocolate,Drinking Chocolate,118,118,755.20,0.10806907199247614878

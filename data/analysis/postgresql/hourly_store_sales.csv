@@ -1,0 +1,46 @@
+﻿store_id,store_location,hour,transactions,quantity,revenue
+3,Astoria,6,2,4,10.00
+3,Astoria,7,4182,5867,19042.80
+3,Astoria,8,4970,6759,22809.40
+3,Astoria,9,5080,7050,23168.57
+3,Astoria,10,5291,7392,24443.62
+3,Astoria,11,3413,4890,15487.53
+3,Astoria,12,3436,4953,15676.80
+3,Astoria,13,3454,4890,15932.87
+3,Astoria,14,3327,4677,15233.67
+3,Astoria,15,3415,4738,15593.55
+3,Astoria,16,3605,4988,16129.85
+3,Astoria,17,3402,4912,15853.30
+3,Astoria,18,3468,4899,15954.80
+3,Astoria,19,3554,4972,16907.15
+5,Lower Manhattan,5,8,12,33.50
+5,Lower Manhattan,6,2910,4504,14335.60
+5,Lower Manhattan,7,5794,8852,28543.62
+5,Lower Manhattan,8,5786,8800,28377.53
+5,Lower Manhattan,9,5911,8920,29110.67
+5,Lower Manhattan,10,6297,9449,30638.96
+5,Lower Manhattan,11,2753,4085,12874.97
+5,Lower Manhattan,12,2824,4187,13156.49
+5,Lower Manhattan,13,2635,3767,12359.58
+5,Lower Manhattan,14,2868,4310,13847.12
+5,Lower Manhattan,15,3041,4584,14744.65
+5,Lower Manhattan,16,2805,4152,13035.42
+5,Lower Manhattan,17,2525,3748,11497.51
+5,Lower Manhattan,18,1425,2076,6465.69
+5,Lower Manhattan,19,127,198,746.67
+5,Lower Manhattan,20,73,98,289.27
+8,Hell's Kitchen,6,1676,2349,7531.17
+8,Hell's Kitchen,7,3459,4738,15975.05
+8,Hell's Kitchen,8,6911,9657,31557.44
+8,Hell's Kitchen,9,6769,9396,32882.44
+8,Hell's Kitchen,10,6962,9877,33606.56
+8,Hell's Kitchen,11,3585,5038,17890.64
+8,Hell's Kitchen,12,2444,3546,11348.00
+8,Hell's Kitchen,13,2626,3783,12072.70
+8,Hell's Kitchen,14,2751,3939,12290.00
+8,Hell's Kitchen,15,2507,3577,11316.25
+8,Hell's Kitchen,16,2699,3762,12023.98
+8,Hell's Kitchen,17,2808,4028,12751.00
+8,Hell's Kitchen,18,2608,3854,11863.21
+8,Hell's Kitchen,19,2402,3415,10766.36
+8,Hell's Kitchen,20,528,778,2636.37
